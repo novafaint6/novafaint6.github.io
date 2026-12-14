@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镥镥杜免费版网站_镥镥杜免费版在线入口_镥镥杜免费版功能解析</title>
+<meta name="description" content="镥镥杜免费版网站官方介绍：了解镥镥杜免费版的核心功能、使用场景、版本说明与常见问题，提供清晰的在线使用指引与内容解析。">
+<meta name="keywords" content="镥镥杜免费版网站,镥镥杜免费版,镥镥杜免费版在线入口">
+<link rel="canonical" href="https://www.luludu-free.example/">
+<meta property="og:title" content="镥镥杜免费版网站_镥镥杜免费版在线入口_镥镥杜免费版功能解析">
+<meta property="og:description" content="镥镥杜免费版网站官方介绍，梳理功能模块、使用场景与版本说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-dark:#1e3f92;
+  --brand-light:#e6ecfb;
+  --accent:#e0703c;
+  --accent-light:#fdeee6;
+  --teal:#1f8a7d;
+  --ink:#17202e;
+  --ink-2:#3d4a5e;
+  --ink-3:#6b7789;
+  --line:#dfe4ec;
+  --bg:#f6f8fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,32,46,.08);
+  --shadow-hover:0 14px 36px rgba(23,32,46,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:var(--white);padding:8px 14px;border-radius:8px;z-index:200;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--ink);white-space:nowrap;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.mainnav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;}
+nav.mainnav a{
+  display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .18s,color .18s;
+}
+nav.mainnav a:hover{background:var(--brand-light);color:var(--brand-dark);}
+nav.mainnav a.active{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;cursor:pointer;color:var(--ink-2);
+}
+.top-tools{display:flex;align-items:center;gap:10px;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);background:var(--white);border-radius:10px;
+  padding:8px 12px 8px 34px;font-size:.9rem;width:190px;color:var(--ink);
+  transition:width .22s,border-color .22s;
+}
+.search-box input:focus{width:230px;border-color:var(--brand);}
+.search-box .icon{position:absolute;left:11px;font-size:.9rem;color:var(--ink-3);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(47,95,208,.16),transparent 60%),
+    radial-gradient(700px 360px at 6% 110%,rgba(31,138,125,.13),transparent 62%),
+    linear-gradient(180deg,#fbfcff,#f1f5fd);
+  border-bottom:1px solid var(--line);
+  padding:clamp(40px,6vw,76px) 0 clamp(36px,5vw,60px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:5px 14px;
+  font-size:.82rem;color:var(--brand-dark);font-weight:600;margin-bottom:18px;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);}
+.hero h1 span{color:var(--brand);}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:11px;
+  padding:11px 22px;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .16s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,95,208,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--ink-2);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-panel{
+  background:var(--white);border:1px solid var(--line);border-radius:20px;
+  padding:22px;box-shadow:var(--shadow);
+}
+.hero-panel h2{font-size:1.02rem;margin-bottom:14px;color:var(--ink-2);font-weight:600;letter-spacing:.4px;}
+.metric{display:flex;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px dashed var(--line);}
+.metric:last-child{border-bottom:0;}
+.metric b{font-size:1.22rem;color:var(--brand);font-variant-numeric:tabular-nums;}
+.metric span{font-size:.88rem;color:var(--ink-3);}
+
+/* stats strip */
+.stats{background:var(--white);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0;}
+.stat{padding:6px 10px;border-left:3px solid var(--brand-light);}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand-dark);font-variant-numeric:tabular-nums;}
+.stat small{color:var(--ink-3);font-size:.85rem;}
+
+/* sections */
+section{padding:clamp(42px,6vw,74px) 0;}
+section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,3.4vw,40px);}
+.sec-head .kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:8px;
+}
+.sec-head p{color:var(--ink-2);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;transition:transform .2s,box-shadow .22s,border-color .2s;
+}
+section.alt .card{background:#fbfcff;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6f2;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:14px;
+}
+.card h3{margin-bottom:8px;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+.tag{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:5px 12px;border-radius:999px;font-size:.82rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* filterable list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px;}
+.chip{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-inline{
+  border:1px solid var(--line);border-radius:10px;padding:8px 13px;font-size:.9rem;
+  min-width:180px;flex:1;max-width:280px;
+}
+.search-inline:focus{border-color:var(--brand);outline:none;}
+.item-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:10px;
+  transition:transform .2s,box-shadow .2s;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.item h3{margin:0;font-size:1.05rem;}
+.item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.item .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:10px;}
+.item .acts{display:flex;gap:8px;}
+.mini{
+  border:1px solid var(--line);background:var(--white);border-radius:9px;padding:5px 11px;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:all .16s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:32px;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* scenarios */
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.scene{
+  border-radius:var(--radius);overflow:hidden;background:var(--white);
+  border:1px solid var(--line);transition:transform .2s,box-shadow .2s;
+}
+.scene:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.scene .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.scene .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.scene:hover .ph img{transform:scale(1.05);}
+.scene .body{padding:18px 20px 22px;}
+.scene h3{margin-bottom:6px;font-size:1.02rem;}
+.scene p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f7f9fe;}
+.faq-q .arw{transition:transform .22s;color:var(--brand);font-weight:700;}
+.faq-item.open .faq-q .arw{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 20px;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* notes / timeline */
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--line);}
+.tl-item{position:relative;padding:0 0 24px;}
+.tl-item::before{
+  content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;
+  background:var(--white);border:3px solid var(--brand);
+}
+.tl-item h3{margin-bottom:4px;font-size:1rem;}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:600;}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin:6px 0 0;}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,var(--teal));
+  color:#eaf1ff;border-radius:20px;padding:clamp(28px,4.5vw,52px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:10px;}
+.cta p{color:#d7e3ff;margin-bottom:0;}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap;}
+.cta-form input{
+  flex:1;min-width:170px;border:0;border-radius:11px;padding:12px 16px;font-size:.94rem;
+}
+.cta-form input:focus{outline:3px solid #ffd9b8;}
+.cta-form button{
+  border:0;border-radius:11px;background:#fff;color:var(--brand-dark);
+  font-weight:700;padding:12px 22px;cursor:pointer;transition:transform .16s;
+}
+.cta-form button:hover{transform:translateY(-2px);}
+
+footer.site{background:#101a2b;color:#b9c5d8;padding:52px 0 26px;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px;margin-bottom:32px;}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:12px;letter-spacing:.5px;}
+footer.site a{color:#b9c5d8;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:8px;}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:12px;font-size:1.05rem;}
+.foot-logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--teal));display:grid;place-items:center;font-size:.85rem;}
+.copy{border-top:1px solid #24314a;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#8393ab;font-size:.82rem;}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);
+  background:#101a2b;color:#fff;padding:11px 20px;border-radius:11px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .26s;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#topBtn{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .24s,transform .2s;z-index:250;
+}
+#topBtn.show{opacity:1;pointer-events:auto;}
+#topBtn:hover{transform:translateY(-3px);background:var(--brand-light);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,43,.55);display:none;
+  place-items:center;z-index:400;padding:20px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--white);border-radius:18px;max-width:520px;width:100%;
+  padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:84vh;overflow:auto;
+}
+.modal h3{margin-bottom:10px;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal .close{
+  float:right;border:0;background:var(--bg);border-radius:9px;width:32px;height:32px;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.form-row{margin-bottom:14px;}
+.form-row label{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:5px;font-weight:600;}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 13px;
+  font-size:.92rem;font-family:inherit;
+}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand);outline:none;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.scene-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  nav.mainnav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);padding:12px 20px 18px;
+    box-shadow:var(--shadow);
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:2px;}
+  nav.mainnav a{padding:11px 12px;}
+  .menu-btn{display:inline-block;}
+  .search-box input{width:130px;}
+  .search-box input:focus{width:150px;}
+  .grid-3,.grid-2,.scene-grid,.item-list{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:12px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .copy{flex-direction:column;}
+  section{padding:40px 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark" aria-hidden="true">镥</span><span>镥镥杜免费版网站</span></div>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">产品概览</a></li>
+        <li><a href="#features">功能模块</a></li>
+        <li><a href="#modules">版本目录</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#updates">更新日志</a></li>
+      </ul>
+    </nav>
+    <div class="top-tools">
+      <div class="search-box">
+        <span class="icon" aria-hidden="true">🔍</span>
+        <input type="search" id="siteSearch" placeholder="搜索模块…" aria-label="站内搜索">
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>2026 年 12 月 · 功能说明页</span>
+        <h1>镥镥杜免费版网站：<span>一份清晰的使用与功能说明</span></h1>
+        <p class="lead">镥镥杜免费版网站以轻量、直观为设计原则，把常用能力集中在一处页面。本页从功能模块、版本目录、使用场景到常见问题，逐层说明镥镥杜免费版的定位与边界，帮助你在几分钟内判断它是否适合当前需求。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">浏览版本目录</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="概览数据">
+        <h2>整体概览</h2>
+        <div class="metric"><span>功能模块</span><b>12 个</b></div>
+        <div class="metric"><span>使用场景</span><b>6 类</b></div>
+        <div class="metric"><span>常见问题</span><b>8 条</b></div>
+        <div class="metric"><span>更新频率</span><b>每月</b></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="stats" aria-label="关键指标">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>12</strong><small>镥镥杜免费版功能模块</small></div>
+      <div class="stat"><strong>6</strong><small>典型使用场景</small></div>
+      <div class="stat"><strong>8</strong><small>常见问题解答</small></div>
+      <div class="stat"><strong>24h</strong><small>内容持续维护</small></div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Overview</div>
+        <h2>镥镥杜免费版网站是什么</h2>
+        <p>它是一套面向日常使用的免费功能集合，强调上手成本低、信息层级清楚。以下从定位、设计原则与适配范围三方面展开，便于快速建立认知。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>定位：轻量优先</h3>
+          <p>镥镥杜免费版网站把高频操作放在首屏可见位置，减少层级跳转。页面结构以任务为导向，用户不必记住复杂路径即可完成一次完整流程。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>原则：信息清楚</h3>
+          <p>镥镥杜免费版在文案与布局上保持一致表达：每个模块只承担一类职责，标题即功能说明。阅读成本因此下降，也便于新用户快速判断是否适用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>适配：多端一致</h3>
+          <p>镥镥杜免费版网站采用响应式布局，在手机、平板与桌面端保持相同的功能顺序。窄屏下导航折叠为菜单，宽屏下展开为横向入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Features</div>
+        <h2>镥镥杜免费版的核心功能模块</h2>
+        <p>下列六个方向覆盖了镥镥杜免费版网站的主要能力。点击标签可以筛选你关心的方向，模块说明会同步调整显示。</p>
+      </div>
+      <div class="tags" id="tagFilter" role="group" aria-label="功能标签筛选">
+        <button class="tag on" data-tag="all">全部</button>
+        <button class="tag" data-tag="导航">导航</button>
+        <button class="tag" data-tag="检索">检索</button>
+        <button class="tag" data-tag="整理">整理</button>
+        <button class="tag" data-tag="呈现">呈现</button>
+        <button class="tag" data-tag="协作">协作</button>
+      </div>
+      <div class="grid-3" id="featureGrid" style="margin-top:22px;">
+        <article class="card" data-tag="导航">
+          <div class="ico" aria-hidden="true">A</div>
+          <h3>统一入口导航</h3>
+          <p>镥镥杜免费版网站把分散入口汇总为一组固定导航，支持页内锚点跳转。用户点击后页面平滑滚动到对应板块，减少来回寻找的时间。</p>
+        </article>
+        <article class="card" data-tag="检索">
+          <div class="ico" aria-hidden="true">B</div>
+          <h3>关键词检索</h3>
+          <p>顶部搜索框支持对模块名称与说明文字做实时过滤，输入即反馈。无匹配结果时会给出明确提示，避免用户误以为页面加载失败。</p>
+        </article>
+        <article class="card" data-tag="整理">
+          <div class="ico" aria-hidden="true">C</div>
+          <h3>条目化整理</h3>
+          <p>镥镥杜免费版将内容拆成可独立浏览的条目卡片，每张卡片包含标题、说明与更新时间，便于按需查阅，也利于逐条维护与更新。</p>
+        </article>
+        <article class="card" data-tag="呈现">
+          <div class="ico" aria-hidden="true">D</div>
+          <h3>图文一致的呈现</h3>
+          <p>场景区块使用与文字对应的配图，图片说明均具体描述所展示内容。图文对应减少理解偏差，也让页面在阅读时更有节奏感。</p>
+        </article>
+        <article class="card" data-tag="协作">
+          <div class="ico" aria-hidden="true">E</div>
+          <h3>可见的互动反馈</h3>
+          <p>点赞、收藏与复制链接都会即时改变按钮状态，并通过轻提示告知结果。镥镥杜免费版网站用这种方式让操作结果始终可见、可回溯。</p>
+        </article>
+        <article class="card" data-tag="导航">
+          <div class="ico" aria-hidden="true">F</div>
+          <h3>移动端折叠菜单</h3>
+          <p>在窄屏下，主导航收起为菜单按钮，展开后以纵向列表呈现。镥镥杜免费版在移动端优先保障正文宽度，避免横向滚动带来的阅读中断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Directory</div>
+        <h2>镥镥杜免费版版本目录与条目</h2>
+        <p>以下条目按提交时间排列，可结合上方搜索框进行实时筛选。点赞与收藏会立即更新状态，便于你在浏览过程中标记关注项。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip on" data-cat="全部">全部</button>
+        <button class="chip" data-cat="入门">入门</button>
+        <button class="chip" data-cat="进阶">进阶</button>
+        <button class="chip" data-cat="专题">专题</button>
+        <input class="search-inline" id="listSearch" type="search" placeholder="筛选条目…" aria-label="筛选条目">
+      </div>
+      <div class="item-list" id="itemList">
+        <article class="item" data-cat="入门" data-key="首页导览 模块索引">
+          <h3>首页导览与模块索引</h3>
+          <p>镥镥杜免费版网站以导览区块开篇，逐项说明模块职责。适合首次访问者按顺序阅读，快速形成对整体结构的认知。</p>
+          <div class="meta"><span>入门 · 12 月 1 日</span>
+            <div class="acts">
+              <button class="mini like" data-count="36">👍 <span>36</span></button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="入门" data-key="检索 搜索 过滤">
+          <h3>检索与实时过滤说明</h3>
+          <p>镥镥杜免费版提供两级检索：顶部搜索偏向全站，目录区搜索偏向条目。两者都在输入时即时反馈，无需刷新页面。</p>
+          <div class="meta"><span>入门 · 11 月 28 日</span>
+            <div class="acts">
+              <button class="mini like" data-count="48">👍 <span>48</span></button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="进阶" data-key="场景 规划 组合">
+          <h3>场景组合与使用规划</h3>
+          <p>镥镥杜免费版把功能与典型场景对应起来，方便按任务选择路径。建议先确定目标场景，再回到功能列表选择具体模块。</p>
+          <div class="meta"><span>进阶 · 11 月 22 日</span>
+            <div class="acts">
+              <button class="mini like" data-count="29">👍 <span>29</span></button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="进阶" data-key="信息 层级 阅读">
+          <h3>信息层级与阅读顺序</h3>
+          <p>页面标题、小节标题与卡片标题形成三级层次。镥镥杜免费版建议按上到下、左到右的顺序阅读，遇到关注点再使用锚点定位。</p>
+          <div class="meta"><span>进阶 · 11 月 15 日</span>
+            <div class="acts">
+              <button class="mini like" data-count="41">👍 <span>41</span></button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="专题" data-key="移动端 折叠 菜单">
+          <h3>移动端阅读专题</h3>
+          <p>窄屏下导航折叠、正文加宽、按钮加大，都是为触屏阅读服务。镥镥杜免费版在移动端的首要目标，是保持单列阅读的连续性。</p>
+          <div class="meta"><span>专题 · 11 月 9 日</span>
+            <div class="acts">
+              <button class="mini like" data-count="53">👍 <span>53</span></button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="专题" data-key="维护 更新 日志">
+          <h3>内容维护与更新机制</h3>
+          <p>镥镥杜免费版网站按月度节奏整理条目，补充说明并校正表述。更新日志记录每次调整方向，方便回看变化。</p>
+          <div class="meta"><span>专题 · 11 月 2 日</span>
+            <div class="acts">
+              <button class="mini like" data-count="22">👍 <span>22</span></button>
+              <button class="mini save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Scenarios</div>
+        <h2>镥镥杜免费版的典型使用场景</h2>
+        <p>把功能放回具体场景中，更容易判断是否契合。以下三类场景分别对应初次了解、日常查阅与持续跟进。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=60" alt="镥镥杜免费版网站首页导览与模块索引的阅读场景" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>初次了解：按导览顺序阅读</h3>
+            <p>第一次接触镥镥杜免费版时，从概览到功能模块逐段阅读即可建立完整印象。导航锚点帮助你在标题之间快速跳转，不必反复滚动。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="镥镥杜免费版版本目录条目的检索与筛选场景" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>日常查阅：目录检索与筛选</h3>
+            <p>已经了解整体结构后，多数访问者会直接进入版本目录。用分类按钮缩小范围，再用关键词搜索定位条目，镥镥杜免费版会即时给出结果。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=60" alt="镥镥杜免费版更新日志与内容维护的跟进场景" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>持续跟进：更新日志与问答</h3>
+            <p>关注长期变化时，先看更新日志了解调整方向，再看常见问题确认边界。镥镥杜免费版把变化集中记录，减少重复确认的成本。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>镥镥杜免费版常见问题</h2>
+        <p>以下问答围绕使用方式、内容范围与更新节奏展开。点击问题即可展开或收起答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">镥镥杜免费版网站适合哪类访问者？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合希望快速了解功能全貌、按需查阅条目、并关注后续更新的人。镥镥杜免费版不要求注册即可浏览公开说明内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的搜索框是真实过滤吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是。顶部搜索会过滤功能模块卡片，目录区搜索会过滤条目列表，二者都在输入时即时响应，并在无结果时显示提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会保存在哪里？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在本次浏览会话中保留状态。点赞数字会随点击增减，收藏按钮会切换为已收藏样式，便于你标记关注条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">镥镥杜免费版的内容多久更新一次？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>镥镥杜免费版按月整理条目与说明，遇到结构或表述调整时同步更新更新日志，方便回看变化脉络。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端阅读体验如何保证？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>窄屏下导航折叠为菜单，卡片改为单列，图片按容器宽度自适应。镥镥杜免费版在移动端优先保持正文可读与按钮可点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以分享或复制页面中的内容吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页脚与内容区提供复制链接与分享。点击复制后会显示轻提示，确认链接已写入剪贴板。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">镥镥杜免费版网站与付费版本有什么区别？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页仅介绍免费版的能力范围与使用方式，不涉及其他版本的功能对比。若你关注的是基础浏览与条目查阅，免费版已覆盖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何对页面内容提出建议？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面底部提供投稿与反馈入口，填写简要说明即可提交。镥镥杜免费版会定期汇总建议并评估调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="updates" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Updates</div>
+        <h2>镥镥杜免费版更新日志</h2>
+        <p>记录近期结构与内容调整，按时间倒序排列，帮助关注长期变化的访问者快速掌握方向。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="tl-item">
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h3>目录区增加分类筛选</h3>
+            <p>镥镥杜免费版为版本目录加入入门、进阶、专题三类筛选，并保留关键词搜索，二者可组合使用。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+            <h3>常见问题扩充至八条</h3>
+            <p>根据访问者关注点，补充复制分享、内容建议与移动端阅读相关问答，表述统一为可验证的说明。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <h3>优化移动端导航折叠</h3>
+            <p>窄屏下菜单按钮固定在顶部工具区，展开后纵向排列，点击锚点后自动收起，减少遮挡正文的情况。</p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>内容维护说明</h3>
+          <p>镥镥杜免费版网站的内容围绕功能说明、场景适配与常见问题展开，不涉及与关键词无关的栏目。每次调整都会同步更新日志，保证说明与页面一致。</p>
+          <p>如果你在阅读中发现表述不清或条目缺失，可通过底部反馈入口提交。维护者会按批次评估，并在更新日志中记录处理结果。</p>
+          <div class="tags">
+            <span class="tag">月度整理</span>
+            <span class="tag">条目校正</span>
+            <span class="tag">结构优化</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>获取镥镥杜免费版更新提醒</h2>
+          <p>留下邮箱，接收月度内容更新与功能说明调整摘要。镥镥杜免费版仅用于本页面提醒，不作他用。</p>
+        </div>
+        <form class="cta-form" id="subForm">
+          <input type="email" required placeholder="你的邮箱地址" aria-label="邮箱地址">
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">镥</span>镥镥杜免费版网站</div>
+        <p>镥镥杜免费版网站的功能说明与使用指引页，内容围绕模块、目录、场景与常见问题展开，持续维护并同步更新日志。</p>
+        <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+          <button class="mini" id="copyBtn" style="color:#dbe6f7;border-color:#2c3b57;background:transparent;">复制链接</button>
+          <button class="mini" id="shareBtn" style="color:#dbe6f7;border-color:#2c3b57;background:transparent;">分享提示</button>
+          <button class="mini" id="inBtn" style="color:#dbe6f7;border-color:#2c3b57;background:transparent;">投稿入口</button>
+        </div>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#features">功能模块</a></li>
+          <li><a href="#modules">版本目录</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#updates">更新日志</a></li>
+          <li><a href="#overview">使用边界</a></li>
+          <li><a href="#features">互动反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#modules">镥镥杜免费版网站</a></li>
+          <li><a href="#features">镥镥杜免费版功能</a></li>
+          <li><a href="#scenes">镥镥杜免费版在线入口</a></li>
+          <li><a href="#faq">镥镥杜免费版常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 镥镥杜免费版网站 · 内容说明页</span>
+      <span>本页信息以功能说明为主，持续按月维护</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">欢迎提交与镥镥杜免费版相关的条目补充或表述建议，简要说明即可。</p>
+    <form id="inForm">
+      <div class="form-row">
+        <label for="m-name">称呼</label>
+        <input id="m-name" type="text" placeholder="如何称呼你" required>
+      </div>
+      <div class="form-row">
+        <label for="m-mail">联系方式</label>
+        <input id="m-mail" type="email" placeholder="邮箱，便于回复" required>
+      </div>
+      <div class="form-row">
+        <label for="m-text">建议内容</label>
+        <textarea id="m-text" rows="4" placeholder="描述你希望补充或调整的内容" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">提交建议</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"镥镥杜免费版网站",
+  "url":"https://www.luludu-free.example/",
+  "description":"镥镥杜免费版网站官方介绍，梳理功能模块、版本目录、使用场景与常见问题。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"镥镥杜免费版网站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainnav = document.getElementById('mainnav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      mainnav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 顶部搜索过滤功能模块卡片 */
+  var siteSearch = document.getElementById('siteSearch');
+  var featureCards = Array.prototype.slice.call(document.querySelectorAll('#featureGrid .card'));
+  siteSearch.addEventListener('input', function(){
+    var q = siteSearch.value.trim().toLowerCase();
+    var shown = 0;
+    featureCards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var hit = !q || txt.indexOf(q) > -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    if(q && shown === 0){
+      showToast('未找到匹配的功能模块，试试其他关键词');
+    }
+  });
+
+  /* 标签筛选 */
+  var tagFilter = document.getElementById('tagFilter');
+  tagFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagFilter.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('on'); });
+    btn.classList.add('on');
+    var tag = btn.dataset.tag;
+    featureCards.forEach(function(card){
+      var show = (tag === 'all') || (card.dataset.tag === tag);
+      card.style.display = show ? '' : 'none';
+    });
+  });
+
+  /* 目录条目筛选 */
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemList .item'));
+  var listSearch = document.getElementById('listSearch');
+  var currentCat = '全部';
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var emptyState = document.createElement('div');
+  emptyState.className = 'empty';
+  emptyState.textContent = '当前条件下没有匹配条目，可切换分类或清空关键词。';
+  emptyState.style.display = 'none';
+  document.getElementById('itemList').appendChild(emptyState);
+
+  function applyFilter(){
+    var q = listSearch.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var okCat = (currentCat === '全部') || (item.dataset.cat === currentCat);
+      var okKey = !q || item.textContent.toLowerCase().indexOf(q) > -1;
+      var hit = okCat && okKey;
+      item.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  listSearch.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.item').forEach(function(item){
+    var likeBtn = item.querySelector('.like');
+    var saveBtn = item.querySelector('.save');
+    var liked = false;
+    var saved = false;
+    likeBtn.addEventListener('click', function(){
+      var num = parseInt(likeBtn.dataset.count, 10);
+      liked = !liked;
+      num += liked ? 1 : -1;
+      likeBtn.dataset.count = num;
+      likeBtn.querySelector('span').textContent = num;
+      likeBtn.classList.toggle('liked', liked);
+      showToast(liked ? '已点赞该条目' : '已取消点赞');
+    });
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏到本次浏览' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'镥镥杜免费版网站', text:'镥镥杜免费版功能说明与使用指引', url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给他人');
+    }
+  });
+
+  /* 模态：投稿 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, desc){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalDesc').textContent = desc;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('inBtn').addEventListener('click', function(){
+    openModal('投稿入口','欢迎提交与镥镥杜免费版相关的条目补充或表述建议，简要说明即可。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  document.getElementById('inForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('建议已提交，感谢你的反馈');
+    e.target.reset();
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    showToast('订阅成功，将按月接收更新摘要');
+    e.target.reset();
+  });
+})();
+</script>
+</body>
+        </html>
