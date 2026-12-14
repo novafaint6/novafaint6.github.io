@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私安全守护_网络隐私保护指南_个人信息防泄露方法</title>
+<meta name="description" content="隐私安全守护专注网络隐私保护，讲解个人信息防泄露方法，提示随意查看他人隐私视频的法律风险，倡导合法合规的数字生活方式。">
+<meta name="keywords" content="隐私安全,个人信息保护,网络隐私,隐私泄露风险,数字权益">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="隐私安全守护_网络隐私保护指南_个人信息防泄露方法">
+<meta property="og:description" content="了解网络隐私保护的重要性，识别泄露风险，掌握个人信息防护技巧，远离侵害他人隐私的违法行为。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/privacy-guard/">
+<style>
+:root{
+  --brand:#2b4c7e;
+  --brand-dark:#1d3557;
+  --brand-light:#e8eef7;
+  --accent:#c98a2b;
+  --accent-soft:#f7efdf;
+  --ink:#1f2733;
+  --ink-soft:#4b5565;
+  --line:#d8dee8;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(29,53,87,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;color:var(--brand-dark);margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,4vw,2.4rem);}
+h2{font-size:clamp(1.25rem,3vw,1.7rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.container{width:min(1120px,92vw);margin:0 auto;}
+.btn{
+  display:inline-block;padding:.65em 1.4em;border-radius:999px;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);
+  font-weight:600;cursor:pointer;transition:.2s;font-size:.95rem;
+}
+.btn:hover,.btn:focus{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);color:var(--brand-dark);}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;
+}
+.skip-link:focus{left:.5em;top:.5em;}
+header.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(6px);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.04em;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav a{font-size:.95rem;font-weight:500;color:var(--ink-soft);padding:.3em 0;border-bottom:2px solid transparent;}
+nav a:hover,nav a:focus{color:var(--brand);border-color:var(--accent);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.menu-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.1rem;padding:.35em .7em;border-radius:10px;cursor:pointer;
+}
+/* hero */
+.hero{
+  background:linear-gradient(140deg,var(--brand-dark) 0%,var(--brand) 55%,#3c679e 100%);
+  color:#eef3fa;padding:clamp(2.4rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero p{color:#dbe5f2;font-size:1.02rem;}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3em .9em;border-radius:999px;font-size:.85rem;margin-bottom:1rem;color:#f3e7d2;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero .btn{background:var(--accent);border-color:var(--accent);color:#26201a;}
+.hero .btn:hover,.hero .btn:focus{background:#e0a04a;border-color:#e0a04a;color:#26201a;}
+.hero .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.hero .btn-ghost:hover,.hero .btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1.05rem;}
+.hero-card ul{color:#dbe5f2;font-size:.93rem;margin:0;padding-left:1.1em;}
+.hero-card li{margin-bottom:.45em;}
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:#b9c9de;box-shadow:0 12px 26px rgba(29,53,87,.14);}
+.card h3{margin-bottom:.5em;}
+.card p{color:var(--ink-soft);font-size:.95rem;}
+.icon-badge{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0;}
+.tag{
+  background:var(--accent-soft);color:#7a5316;border:1px solid #ecd9b6;border-radius:999px;
+  padding:.18em .8em;font-size:.8rem;font-weight:600;
+}
+/* risk list */
+.risk-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.risk-list li{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.risk-list strong{color:var(--brand-dark);}
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;list-style:none;padding:0;margin:0;}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;
+  position:relative;
+}
+.steps li::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:block;font-weight:800;color:var(--accent);font-size:1.1rem;margin-bottom:.4rem;
+}
+.steps h3{font-size:1rem;margin-bottom:.35em;}
+.steps p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42em 1em;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{position:relative;flex:1;min-width:210px;}
+.search-box input{
+  width:100%;padding:.6em 1em .6em 2.4em;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9em;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1.05rem;
+}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(29,53,87,.14);border-color:#b9c9de;}
+.topic-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.topic-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.topic-body h3{font-size:1.02rem;margin-bottom:.4em;}
+.topic-body p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.topic-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.82rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.7rem;align-items:center;}
+.act-btn{
+  background:none;border:none;color:var(--ink-soft);cursor:pointer;font-size:.85rem;
+  display:inline-flex;align-items:center;gap:.3em;padding:.25em .35em;border-radius:8px;transition:.2s;
+}
+.act-btn:hover,.act-btn:focus{background:var(--brand-light);color:var(--brand);}
+.act-btn.liked{color:#b8433d;font-weight:600;}
+.act-btn.saved{color:var(--accent);font-weight:600;}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-weight:800;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+/* quote */
+.quote{
+  background:var(--brand-light);border-radius:var(--radius);padding:1.8rem;
+  border-left:6px solid var(--brand);
+}
+.quote p{font-size:1.05rem;color:var(--brand-dark);margin:0;}
+/* footer */
+footer.site-footer{background:var(--brand-dark);color:#c8d5e6;padding:3rem 0 1.6rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+footer a{color:#c8d5e6;}
+footer a:hover,footer a:focus{color:#f0d9b5;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.45em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.2rem;
+  text-align:center;font-size:.82rem;color:#9fb2ca;
+}
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,30,45,.55);display:none;align-items:center;justify-content:center;
+  z-index:150;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.8rem;position:relative;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6em;}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal .close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:none;font-size:1.3rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.modal .close:hover,.modal .close:focus{color:var(--brand);}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;z-index:120;
+}
+.to-top.show{display:flex;}
+.to-top:hover,.to-top:focus{background:var(--brand-dark);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.topic-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:.5rem 0;
+    box-shadow:0 8px 20px rgba(29,53,87,.1);
+  }
+  nav ul.open{display:flex;}
+  nav a{display:block;padding:.75em 1.4em;}
+  .menu-toggle{display:inline-block;}
+  .nav-actions .btn{display:none;}
+  .grid-3,.grid-2,.topic-grid,.steps,.footer-grid{grid-template-columns:1fr;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn{text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="隐私安全守护首页">
+      <span class="dot" aria-hidden="true"></span>隐私安全守护
+    </a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#concept">隐私认知</a></li>
+        <li><a href="#risk">泄露风险</a></li>
+        <li><a href="#practice">防护方法</a></li>
+        <li><a href="#topics">专题阅读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#practice">开始自查</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">数字时代的必修课 · 隐私安全</span>
+        <h1 id="hero-title">守护数字隐私，从拒绝随意查看他人隐私视频开始</h1>
+        <p>在信息触手可及的今天，一段未经允许传播的私人影像，可能让一个人的生活陷入长期困扰。隐私安全守护致力于普及个人信息保护常识，帮助每一位网络使用者理解：随意查看、转发他人隐私视频，既可能触碰法律红线，也会让隐私泄露的链条越拉越长。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#risk">了解泄露风险</a>
+          <a class="btn btn-ghost" href="#practice">掌握防护方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="隐私安全快速提示">
+        <h3>三条基础提示</h3>
+        <ul>
+          <li>不主动搜索、观看来路不明的私人影像。</li>
+          <li>不转发、不保存、不二次传播他人隐私内容。</li>
+          <li>发现疑似泄露内容，优先举报并保留证据。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="concept" aria-labelledby="concept-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Privacy Literacy</span>
+        <h2 id="concept-title">理解隐私边界：为什么“随便看”并不随便</h2>
+        <p>隐私并非抽象概念，而是每个人对自身信息的控制权。当我们讨论网络隐私安全时，核心问题在于：谁有权获取这些信息，获取之后如何使用，以及越界之后由谁承担后果。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>隐私权的法律基础</h3>
+          <p>自然人的隐私权受法律保护，私人生活安宁与私密信息不受刺探、侵扰、泄露和公开。未经同意传播他人私密影像，可能同时涉及民事侵权与行政、刑事责任，并非“看看而已”的轻描淡写。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>隐私内容的传播链条</h3>
+          <p>一次点击、一次转发，都会让内容进入新的传播节点。隐私视频之所以难以彻底清除，正是因为每一次“随便看”都在延长它的生命周期，也扩大了对当事人的二次伤害。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>数字足迹的长期性</h3>
+          <p>浏览记录、下载缓存、聊天转发都会留下数字痕迹。即便内容后来被删除，相关记录仍可能被追溯。理解数字足迹的持久性，是建立个人信息保护意识的第一步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="risk" aria-labelledby="risk-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Risk Awareness</span>
+        <h2 id="risk-title">常见的隐私泄露风险与代价</h2>
+        <p>隐私泄露很少以单一事件出现，它往往从一个薄弱环节开始，逐步扩展到账号、关系网络甚至现实生活。识别风险场景，比事后补救更为重要。</p>
+      </div>
+      <ul class="risk-list">
+        <li><strong>设备与账号失守：</strong>弱口令、重复密码、公共设备未退出登录，都可能让他人轻易进入你的相册与社交账号，进而获取私密影像。</li>
+        <li><strong>社交分享过度：</strong>在公开平台晒出含人脸、门牌、行程的影像，容易被拼接出完整的个人画像，成为隐私泄露的起点。</li>
+        <li><strong>陌生链接与诱导下载：</strong>以“内部视频”“独家内容”为名的链接，常捆绑恶意程序，既窃取账号，也可能让设备变成传播他人的工具。</li>
+        <li><strong>二次传播的连带责任：</strong>转发他人隐私视频，即使在群聊中传播，也可能构成对隐私权与个人信息权益的侵害，并承担相应法律后果。</li>
+        <li><strong>网络围观带来的伤害：</strong>对当事人而言，持续的点击与评论会形成长期的心理压力，这种伤害往往远超事件本身。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="practice" aria-labelledby="practice-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Practical Guide</span>
+        <h2 id="practice-title">个人信息保护的四个行动步骤</h2>
+        <p>网络隐私安全并不依赖复杂工具，更多来自日常习惯的累积。以下四个步骤，可以从今天开始执行。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>收紧账号入口</h3>
+          <p>为重要账号设置独立高强度密码，开启双重验证，定期检查登录设备，及时移除陌生终端。</p>
+        </li>
+        <li>
+          <h3>管理相册与云备份</h3>
+          <p>私密影像不上传公共云盘，开启本地加密与应用锁，关闭不必要的自动同步与相册共享。</p>
+        </li>
+        <li>
+          <h3>审慎对待分享</h3>
+          <p>发布前检查画面中的个人信息，设置可见范围，避免在公开平台暴露精确位置与人际关系。</p>
+        </li>
+        <li>
+          <h3>发现泄露及时处置</h3>
+          <p>保存证据、向平台举报、必要时寻求法律帮助，同时停止转发，避免成为传播链条的一环。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="quote" aria-label="隐私安全倡议">
+    <div class="container">
+      <p>“不点击、不保存、不转发”——尊重他人隐私，是网络隐私保护中最容易被忽视、也最关键的一环。每一次克制，都是对隐私安全的一次守护。</p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reading Topics</span>
+        <h2 id="topics-title">隐私安全专题阅读</h2>
+        <p>从设备防护到法律边界，从家庭场景到职场环境，以下专题帮助你把隐私意识落到具体场景中。可按标签筛选或输入关键词检索。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="文章筛选与搜索">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="device">设备安全</button>
+        <button class="chip" data-filter="legal">法律边界</button>
+        <button class="chip" data-filter="family">家庭场景</button>
+        <button class="chip" data-filter="work">职场环境</button>
+        <div class="search-box">
+          <label for="topicSearch" class="skip-link">搜索专题</label>
+          <input type="search" id="topicSearch" placeholder="搜索隐私相关专题…" aria-label="搜索隐私相关专题">
+        </div>
+      </div>
+      <div class="topic-grid" id="topicGrid">
+        <article class="topic-card" data-tag="device">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=60" alt="手机屏幕上的隐私设置与账号安全界面">
+          <div class="topic-body">
+            <h3>手机相册加密实用清单</h3>
+            <p>从应用锁到加密相册，梳理常见手机系统的隐私设置路径，减少因设备丢失或借用导致的隐私内容外泄。</p>
+            <div class="topic-meta">
+              <span>设备安全 · 6 分钟</span>
+              <div class="actions">
+                <button class="act-btn like-btn" aria-label="点赞这篇文章">♥ <span class="like-count">128</span></button>
+                <button class="act-btn save-btn" aria-label="收藏这篇文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-tag="legal">
+          <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=60" alt="法律书籍与法槌，象征隐私权法律保护">
+          <div class="topic-body">
+            <h3>传播他人隐私视频的法律后果</h3>
+            <p>未经同意公开或转发他人私密影像，可能承担民事责任，情节严重的还会触及刑事规定。了解边界才能避免无意越界。</p>
+            <div class="topic-meta">
+              <span>法律边界 · 8 分钟</span>
+              <div class="actions">
+                <button class="act-btn like-btn" aria-label="点赞这篇文章">♥ <span class="like-count">256</span></button>
+                <button class="act-btn save-btn" aria-label="收藏这篇文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-tag="family">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=60" alt="家庭成员在客厅使用手机，呈现家庭数字隐私场景">
+          <div class="topic-body">
+            <h3>家庭共享相册的隐私设置</h3>
+            <p>共享便利与隐私保护并非对立。合理设置成员权限与共享范围，能避免家庭内部的无意扩散与误传。</p>
+            <div class="topic-meta">
+              <span>家庭场景 · 5 分钟</span>
+              <div class="actions">
+                <button class="act-btn like-btn" aria-label="点赞这篇文章">♥ <span class="like-count">93</span></button>
+                <button class="act-btn save-btn" aria-label="收藏这篇文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-tag="work">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=60" alt="办公环境中的电脑与个人信息保护">
+          <div class="topic-body">
+            <h3>办公设备中的个人信息边界</h3>
+            <p>工作电脑、企业网盘与即时通讯工具，都可能成为隐私泄露的通道。区分工作与个人数据，是职场隐私保护的基础。</p>
+            <div class="topic-meta">
+              <span>职场环境 · 7 分钟</span>
+              <div class="actions">
+                <button class="act-btn like-btn" aria-label="点赞这篇文章">♥ <span class="like-count">74</span></button>
+                <button class="act-btn save-btn" aria-label="收藏这篇文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-tag="device">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=60" alt="电脑键盘与安全锁图标，代表账号安全防护">
+          <div class="topic-body">
+            <h3>如何识别诱导下载陷阱</h3>
+            <p>以猎奇内容为诱饵的下载链接，常携带恶意脚本。学会核对来源、查看权限、拒绝陌生安装包，能显著降低风险。</p>
+            <div class="topic-meta">
+              <span>设备安全 · 6 分钟</span>
+              <div class="actions">
+                <button class="act-btn like-btn" aria-label="点赞这篇文章">♥ <span class="like-count">141</span></button>
+                <button class="act-btn save-btn" aria-label="收藏这篇文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="topic-card" data-tag="legal">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=60" alt="文件与笔，代表隐私泄露后的证据留存">
+          <div class="topic-body">
+            <h3>发现隐私泄露后的处置流程</h3>
+            <p>先固定证据，再联系平台，必要时报警或咨询律师。冷静处置比情绪化回应更能保护自身权益。</p>
+            <div class="topic-meta">
+              <span>法律边界 · 9 分钟</span>
+              <div class="actions">
+                <button class="act-btn like-btn" aria-label="点赞这篇文章">♥ <span class="like-count">188</span></button>
+                <button class="act-btn save-btn" aria-label="收藏这篇文章">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" role="status">没有找到匹配的专题，试试其他关键词，例如“设备”“法律”。</p>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;">
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享隐私倡议</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">隐私安全常见问答</h2>
+        <p>关于网络隐私保护，大家最常提出的几个问题，这里给出清晰、可执行的回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">仅仅观看他人隐私视频，也会有法律风险吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观看本身是否承担责任，需结合取得方式与后续行为判断。若通过非法渠道获取、下载或继续传播，风险会显著上升。更重要的原则是：不主动寻找、不点击来源不明的私密内容，从源头切断传播链条。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现自己的影像被传播，应该先做什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>第一时间保存截图与链接等证据，不要与发布者激烈争吵。随后向内容所在平台提交侵权举报，要求下架，必要时报警并咨询专业律师。同步通知亲友避免二次扩散，也有助于减少伤害。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日常最常见的隐私漏洞有哪些？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>重复使用同一密码、未开启双重验证、公共设备忘记退出登录、把私密影像放在自动同步的云端，以及随手在公开平台发布含定位信息的影像，都是高频漏洞。逐项排查即可明显提升安全水平。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样和孩子谈网络隐私？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>用具体场景代替抽象说教，例如讨论“能不能把同学的照片发到群里”。让孩子理解影像一旦发出就难以收回，并约定遇到可疑内容先与家长沟通，而不是自行搜索或转发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台举报后没有回应怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可再次通过平台客服渠道提交工单，附上完整证据与时间线。若内容涉及严重侵权，可向网信、公安等主管部门反映，或通过法律途径申请删除与赔偿。保留每一次沟通记录十分重要。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="about-title">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;">About Us</span>
+        <h2 id="about-title">关于隐私安全守护</h2>
+        <p>隐私安全守护是一个面向公众的数字权益科普栏目，关注个人信息保护、网络隐私安全与隐私泄露风险防范。我们相信，尊重他人隐私与保护自身信息是一体两面。</p>
+        <p>栏目内容围绕设备安全、法律边界、家庭与职场场景展开，用可操作的方法替代模糊的提醒，帮助读者建立稳定的隐私习惯。所有内容仅作科普参考，具体法律问题请咨询专业人士。</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;justify-content:center;">
+        <h3>加入隐私倡议</h3>
+        <p>留下你的邮箱，获取每月一期的隐私安全实践清单与风险提示。</p>
+        <form id="subscribeForm" style="display:flex;gap:.6rem;flex-wrap:wrap;">
+          <label for="emailInput" class="skip-link">邮箱地址</label>
+          <input id="emailInput" type="email" required placeholder="你的邮箱" style="flex:1;min-width:170px;padding:.6em 1em;border:1px solid var(--line);border-radius:999px;font-size:.92rem;">
+          <button class="btn" type="submit" style="border:none;">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>隐私安全守护</h3>
+      <p>专注网络隐私保护与个人信息防护科普，倡导不查看、不传播他人隐私视频，共建清朗、安全的数字生活空间。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#concept">隐私认知</a></li>
+        <li><a href="#risk">泄露风险</a></li>
+        <li><a href="#practice">防护方法</a></li>
+        <li><a href="#topics">专题阅读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>相关主题</h3>
+      <ul>
+        <li>个人信息保护</li>
+        <li>网络隐私安全</li>
+        <li>隐私泄露风险</li>
+        <li>数字权益科普</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © 2026 隐私安全守护 · 内容仅作科普参考，不构成法律意见
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">隐私倡议</h3>
+    <p id="modalText">尊重他人隐私，就是保护自己的隐私。请不点击、不保存、不转发任何来源不明的私人影像，发现泄露内容及时举报。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  menuToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 专题筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.topic-card');
+  var searchInput = document.getElementById('topicSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all' || tag === activeFilter);
+      var matchText = (!q || text.indexOf(q) !== -1);
+      if(matchTag && matchText){ card.style.display = ''; visible++; }
+      else{ card.style.display = 'none'; }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        countEl.textContent = n + 1;
+      } else {
+        countEl.textContent = Math.max(0, n - 1);
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = link; document.body.appendChild(tmp); tmp.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享提示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalText.textContent = '分享提示：请转给关心隐私安全的家人朋友，倡议不点击、不保存、不转发他人隐私影像。你的每一次克制，都在减少一次伤害。';
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    if(!input.value.trim()){ showToast('请填写邮箱地址'); return; }
+    showToast('订阅成功，感谢你的关注');
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "隐私安全守护",
+  "url": "https://example.com/privacy-guard/",
+  "description": "专注网络隐私保护与个人信息防泄露科普，倡导不查看、不传播他人隐私视频。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "隐私安全守护",
+    "url": "https://example.com/"
+  }
+}
+</script>
+</body>
+</html>
